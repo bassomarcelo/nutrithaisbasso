@@ -95,15 +95,6 @@
     display: none;
 }
 
-/* Espaços invisíveis nas pontas: o primeiro e o último card
-   também podem alcançar o centro da tela no snap */
-.tb-testimonials-track::before,
-.tb-testimonials-track::after {
-    content: '';
-    /* max() protege contra calc negativo em telas muito estreitas */
-    flex: 0 0 max(0px, calc(50% - clamp(280px, 34vw, 390px) / 2 - 18px));
-}
-
 .tb-testimonial-card {
     display: flex;
     flex: 0 0 clamp(280px, 34vw, 390px);
@@ -278,5 +269,14 @@
     .tb-testimonials-track::before,
     .tb-testimonials-track::after {
         flex-basis: max(0px, calc(7% - 18px));
+    }
+
+    /* Espaços invisíveis nas pontas: o primeiro e o último card
+    também podem alcançar o centro da tela no snap */
+    .tb-testimonials-track::before,
+    .tb-testimonials-track::after {
+        content: '';
+        /* max() protege contra calc negativo em telas muito estreitas */
+        flex: 0 0 max(0px, calc(50% - clamp(280px, 34vw, 390px) / 2 - 18px));
     }
 }
