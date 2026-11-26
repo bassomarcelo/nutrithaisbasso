@@ -1,3 +1,4 @@
+import { Link } from "gatsby";
 import React from "react";
 import { PLANS, whatsappLink } from "../../content/site";
 import Reveal from "../common/Reveal";
@@ -10,9 +11,12 @@ export default function Plans() {
         <section className="tb-plans tb-section tb-section--lavender" id="planos">
             <div className="container-custom">
                 <Reveal className="tb-section-heading tb-section-heading--center">
-                    <span className="tb-eyebrow">Planos</span>
-                    <h2>Escolha o seu plano</h2>
-                    <p>Da consulta inicial ao acompanhamento completo do método Seja Real, Não Perfeito: existe um formato para cada momento da sua jornada.</p>
+                    <span className="tb-eyebrow">Tratamento nutricional</span>
+                    <h2>Seu tratamento começa com uma avaliação</h2>
+                    <p>
+                        Cada pessoa chega com uma história, necessidades e objetivos diferentes. Por isso, não trabalhamos com planos prontos ou protocolos iguais
+                        para todos: a indicação do acompanhamento acontece após a consulta avaliativa.
+                    </p>
                 </Reveal>
 
                 <div className="tb-plans-grid">
@@ -75,12 +79,14 @@ export default function Plans() {
                             )}
 
                             <div className="tb-plan-foot">
-                                <div className="tb-plan-price">
-                                    <span>Investimento</span>
-                                    <strong>{plan.price}</strong>
-                                    <em>{plan.note}</em>
-                                    {plan.discount && <span className="tb-plan-discount">{plan.discount}</span>}
-                                </div>
+                                {plan.price && (
+                                    <div className="tb-plan-price">
+                                        <span>Investimento</span>
+                                        <strong>{plan.price}</strong>
+                                        <em>{plan.note}</em>
+                                        {plan.discount && <span className="tb-plan-discount">{plan.discount}</span>}
+                                    </div>
+                                )}
                                 <a className="tb-plan-cta" href={whatsappLink(plan.message)} target="_blank" rel="noreferrer">
                                     {plan.cta}
                                     <i className="fas fa-arrow-right" aria-hidden="true" />
@@ -89,6 +95,17 @@ export default function Plans() {
                         </Reveal>
                     ))}
                 </div>
+
+                <Reveal className="tb-plans-note">
+                    <p className="tb-note">
+                        <strong>Qual acompanhamento é ideal para você?</strong> A indicação acontece após a consulta avaliativa, considerando suas necessidades,
+                        objetivos, disponibilidade e complexidade do tratamento. O primeiro passo é agendar sua avaliação pelo WhatsApp.
+                    </p>
+                    <Link className="tb-btn tb-btn--ghost" to="/tratamento-nutricional">
+                        Conheça o tratamento nutricional
+                        <i className="fas fa-arrow-right" aria-hidden="true" />
+                    </Link>
+                </Reveal>
             </div>
         </section>
     );

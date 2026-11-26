@@ -38,10 +38,13 @@ export default function AboutPreview() {
                         <h2>Nutrição com escuta, ciência e realidade</h2>
                         
                         <p className="tb-lead">
-                            Sou a Thaís Basso, pós-graduada em nutricionista clínica, especialista em Nutrição Funcional, Comportamento Alimentar, Emagredimento e Saúde. Criadora do método Seja Real, Não Perfeito, que integra ciência, comportamento alimentar, neurociência dos hábitos e estilo de vida.  
+                            Sou Thaís Basso, nutricionista, pós-graduada em Nutrição Funcional e Comportamento Alimentar, especialista em Emagrecimento e Saúde e
+                            pós-graduanda em Nutrição Clínica. Criadora do método Seja Real, Não Perfeito, que integra ciência da nutrição, comportamento alimentar,
+                            neurociência dos hábitos e estilo de vida para promover mudanças reais e sustentáveis.
                         </p>
                         <p>
-                            Com mais de 5.000 atendimentos no Brasil e no exterior, atuo com uma nutrição acolhedora, realisa e sustentável, focada em mudanças de comportamento e na sua qualidade de vida.
+                            Com mais de 5.000 atendimentos realizados no Brasil e no exterior, acredito em uma nutrição acolhedora, individualizada e possível de
+                            ser aplicada à vida real, respeitando a história, as necessidades e a individualidade de cada pessoa.
                         </p>
 
                         <ul className="tb-about-preview-list">
@@ -54,8 +57,12 @@ export default function AboutPreview() {
                                 Especialização em Emagrecimento e Saúde
                             </li>
                             <li>
+                                <i className="fas fa-chart-line" aria-hidden="true" />
+                                Pós-graduação em Nutrição Clínica (em andamento)
+                            </li>
+                            <li>
                                 <i className="fas fa-heart" aria-hidden="true" />
-                                Nutrição acolhedora com acompanhamento individual 
+                                Criadora do método Seja Real, Não Perfeito
                             </li>
                         </ul>
 

@@ -2,6 +2,7 @@ import { graphql, useStaticQuery } from "gatsby";
 import { GatsbyImage, getImage } from "gatsby-plugin-image";
 import React from "react";
 import Reveal from "../common/Reveal";
+import { whatsappLink } from "../../content/site";
 import "./Hero.css";
 
 const MARQUEE_PHRASES = ["Emagrecimento com saúde", "Melhora da composição hormonal", "Mais energia e disposição", "Relação leve com a comida", "Prevenção de doenças", "Qualidade de vida"];
@@ -37,18 +38,24 @@ export default function Hero() {
                 <div className="tb-hero-grid">
                     <Reveal className="tb-hero-copy">
                         <h1 className="tb-hero-title">
-                            <span className="tb-hero-title-top">Thaís Basso · Nutricionista Clínica</span>
+                            <span className="tb-hero-title-top">Thaís Basso · Nutricionista Clínica e Comportamental</span>
                             Nutrição para <em>hábitos reais</em>
                         </h1>
-                        <p className="tb-hero-subtitle">Saúde sem dietas desnecessárias, sem culpa e com resultados reais.</p>
+                        <p className="tb-hero-subtitle">Sua saúde não precisa de perfeição, precisa de um plano.</p>
                         <p className="tb-hero-text">
-                            Um trabalho individual para construir hábitos acolhedores, realistas e sustentáveis. Aprenda a comer com autonomia e construir uma rotina
-                            que caiba na sua vida de verdade.
+                            Nutrição clínica, comportamento alimentar e estilo de vida integrados em um tratamento individualizado, que respeita sua história,
+                            suas necessidades e seu momento de vida. Mais do que entregar uma dieta, meu trabalho é ajudar você a compreender seu corpo, transformar
+                            hábitos, conquistar resultados e desenvolver autonomia para mantê-los.
                         </p>
 
                         <div className="tb-actions tb-hero-actions">
-                            <a className="tb-btn tb-btn--primary" href="#atendimento">
-                                Presencial ou online
+                            <a
+                                className="tb-btn tb-btn--primary"
+                                href={whatsappLink("Olá, Thaís! Quero começar meu tratamento nutricional.")}
+                                target="_blank"
+                                rel="noreferrer"
+                            >
+                                Quero começar meu tratamento
                                 <i className="fas fa-arrow-right" aria-hidden="true" />
                             </a>
                             <a className="tb-btn tb-btn--ghost" href="#metodo">
@@ -59,15 +66,15 @@ export default function Hero() {
                         <ul className="tb-hero-trust" aria-label="Credenciais e diferenciais">
                             <li>
                                 <i className="fas fa-heart" aria-hidden="true" />
-                                Mais de 5 anos de experiência clínica
+                                Mais de 5.000 atendimentos realizados
                             </li>
                             <li>
                                 <i className="fas fa-laptop-medical" aria-hidden="true" />
-                                CRN-2 16231D
+                                Experiência clínica de mais de 6 anos
                             </li>
                             <li>
                                 <i className="fas fa-seedling" aria-hidden="true" />
-                                Nutrição funcional e comportamento
+                                Método próprio: Seja Real, Não Perfeito
                             </li>
                         </ul>
                     </Reveal>

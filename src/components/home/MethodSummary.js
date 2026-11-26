@@ -9,11 +9,11 @@ export default function MethodSummary() {
         <section className="tb-method-home tb-section" id="metodo">
             <div className="container-custom">
                 <Reveal className="tb-section-heading tb-section-heading--center">
-                    <span className="tb-eyebrow">As consultas</span>
+                    <span className="tb-eyebrow">A metodologia</span>
                     <h2>Seja Real, Não Perfeito</h2>
                     <p>
-                        Um processo em quatro fases que integra nutrição, comportamento e estilo de vida. Sem promessas mágicas: um caminho possível, construído
-                        junto com você.
+                        A metodologia que orienta todo o tratamento nutricional: quatro fases que integram nutrição clínica, comportamento alimentar e estilo de
+                        vida — da avaliação à manutenção e autonomia. Sem promessas mágicas: um caminho possível, construído junto com você.
                     </p>
                 </Reveal>
 

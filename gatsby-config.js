@@ -92,7 +92,7 @@ module.exports = {
     siteMetadata: {
         title: "Thaís Basso | Nutricionista Clínica e Comportamental",
         description:
-            "Nutricionista clínica e comportamental. Acompanhamento nutricional para hábitos reais, sem culpa e sem perfeição. Atendimento presencial em Carlos Barbosa/RS e consulta nutricional online para todo o Brasil e o exterior.",
+            "Nutricionista clínica e comportamental. Tratamento nutricional individualizado em uma jornada de transformação em saúde, orientada pelo método Seja Real, Não Perfeito. Atendimento presencial em Carlos Barbosa/RS e online para todo o Brasil e o exterior. Seu tratamento começa com uma avaliação individual.",
         canonical: siteUrl,
         siteUrl: siteUrl,
         isDemo: isDemo,

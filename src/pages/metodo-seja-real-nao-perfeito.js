@@ -6,7 +6,7 @@ import Layout from "../components/common/Layout";
 import PageHero from "../components/common/PageHero";
 import Reveal from "../components/common/Reveal";
 import Seo from "../components/common/Seo";
-import { METHOD_PHASES, whatsappLink } from "../content/site";
+import { METHOD_PHASES, PILLARS, whatsappLink } from "../content/site";
 
 const DIFFERENTIALS = [
     {
@@ -31,42 +31,82 @@ const DIFFERENTIALS = [
     },
 ];
 
-const LIFESTYLE_PILLARS = [
-    { icon: "fa-moon", title: "Sono", text: "Descanso de qualidade como base para energia, fome e humor." },
-    { icon: "fa-utensils", title: "Alimentação", text: "Comida real, prazer, cultura e equilíbrio — sem extremos." },
-    { icon: "fa-person-walking", title: "Movimento", text: "Atividade física possível, consistente e prazerosa." },
-    { icon: "fa-brain", title: "Estresse", text: "Estratégias para lidar com a rotina e reduzir a fome emocional." },
-    { icon: "fa-users", title: "Relações", text: "O ambiente e as pessoas ao redor influenciam as escolhas." },
-    { icon: "fa-ban", title: "Vícios", text: "Consciência sobre comportamentos que sabotam o cuidado." },
-];
-
 export default function Metodo() {
     const data = useStaticQuery(graphql`
-        query MetodoHeroImage {
+        query MetodoPageImages {
             image: file(relativePath: { eq: "04-2026/IMG_1354.jpg" }) {
                 childImageSharp {
                     gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 88)
                 }
             }
+
+            pilar_0: file(relativePath: { eq: "guia/pilar-nutricao.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 85)
+                }
+            }
+            pilar_1: file(relativePath: { eq: "guia/pilar-movimento.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 85)
+                }
+            }
+            pilar_2: file(relativePath: { eq: "guia/pilar-sono.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 85)
+                }
+            }
+            pilar_3: file(relativePath: { eq: "guia/pilar-estresse.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 85)
+                }
+            }
+            pilar_4: file(relativePath: { eq: "guia/pilar-relacionamentos.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 85)
+                }
+            }
+            pilar_5: file(relativePath: { eq: "guia/pilar-criatividade.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 85)
+                }
+            }
+            pilar_6: file(relativePath: { eq: "guia/pilar-autoconhecimento.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 85)
+                }
+            }
+            pilar_7: file(relativePath: { eq: "guia/pilar-motivacao.jpg" }) {
+                childImageSharp {
+                    gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 85)
+                }
+            }
         }
     `);
     const image = getImage(data.image.childImageSharp.gatsbyImageData);
+    const pillarImages = PILLARS.map((pillar, index) => getImage(data[`pilar_${index}`].childImageSharp.gatsbyImageData));
 
     return (
         <Layout>
             <PageHero
-                eyebrow="A visão do trabalho"
+                eyebrow="A metodologia do tratamento"
                 title="Método Seja Real, Não Perfeito"
-                intro="Uma forma de trabalhar nutrição que começa pela sua realidade, não por um ideal impossível. O método integra nutrição, comportamento e estilo de vida em quatro fases."
+                intro={
+                    <>
+                        Um método para transformar hábitos, construir saúde e conquistar autonomia.
+                        <br />
+                        A metodologia que orienta o tratamento nutricional: um processo educativo e comportamental, que integra nutrição clínica, comportamento
+                        alimentar, neurociência dos hábitos e estilo de vida — e respeita os diferentes estágios de mudança de cada pessoa.
+                    </>
+                }
                 image={<GatsbyImage image={image} alt="Thaís Basso sorrindo, em um retrato de estúdio" />}
             >
                 <a
                     className="tb-btn tb-btn--primary"
-                    href={whatsappLink("Olá, Thaís! Quero conhecer o Método Seja Real, Não Perfeito.")}
+                    href={whatsappLink("Olá, Thaís! Quero agendar uma consulta avaliativa.")}
                     target="_blank"
                     rel="noreferrer"
                 >
-                    Quero aplicar o método com você
+                    Agendar consulta avaliativa
                     <i className="fas fa-arrow-right" aria-hidden="true" />
                 </a>
             </PageHero>
@@ -93,9 +133,9 @@ export default function Metodo() {
             <section className="tb-section tb-section--lavender">
                 <div className="container-custom">
                     <Reveal className="tb-section-heading tb-section-heading--center">
-                        <span className="tb-eyebrow">As quatro fases</span>
+                        <span className="tb-eyebrow">As quatro fases do método</span>
                         <h2>Como o método acontece na prática</h2>
-                        <p>Cada fase prepara a próxima. O processo não é linear e perfeito: ele se adapta ao seu ritmo e aos seus retornos.</p>
+                        <p>Um processo educativo e comportamental, que respeita o momento de cada pessoa, suas dificuldades, suas possibilidades e sua prontidão para mudar.</p>
                     </Reveal>
 
                     <div className="tb-steps">
@@ -110,6 +150,14 @@ export default function Metodo() {
                             </Reveal>
                         ))}
                     </div>
+
+                    <Reveal className="tb-method-motto">
+                        <h3>Seja real. Aprenda. Evolua. Mantenha.</h3>
+                        <p className="tb-note">
+                            As fases não são etapas rígidas. Uma pessoa pode precisar retornar a uma determinada fase, aprofundar um comportamento ou reorganizar
+                            o tratamento. Isso é justamente o diferencial de respeitar os estágios de mudança.
+                        </p>
+                    </Reveal>
                 </div>
             </section>
 
@@ -125,7 +173,7 @@ export default function Metodo() {
                                 <span className="tb-icon-bubble tb-icon-bubble--violet">
                                     <i className={`fas ${item.icon}`} aria-hidden="true" />
                                 </span>
-                                <h3 style={{ fontSize: "1.05rem", fontFamily: "var(--main-font)", letterSpacing: 0 }}>{item.title}</h3>
+                                <h3>{item.title}</h3>
                                 <p className="tb-small">{item.text}</p>
                             </Reveal>
                         ))}
@@ -136,24 +184,39 @@ export default function Metodo() {
             <section className="tb-section tb-section--lavender">
                 <div className="container-custom">
                     <Reveal className="tb-section-heading tb-section-heading--center">
-                        <span className="tb-eyebrow">Visão integrada</span>
-                        <h2>Nutrição + comportamento + estilo de vida</h2>
-                        <p>
-                            Os seis pilares da medicina do estilo de vida atravessam o processo. Nenhum trabalha sozinho; todos influenciam a forma como você
-                            come, descansa e vive.
-                        </p>
+                        <span className="tb-eyebrow">Pilares da saúde</span>
+                        <h2>Saúde é construída em conjunto</h2>
+                        <p>Os pilares que orientam o método e fazem parte das estratégias de cuidado.</p>
                     </Reveal>
                     <div className="tb-grid tb-grid--3 tb-swipe-sm">
-                        {LIFESTYLE_PILLARS.map((pillar, index) => (
-                            <Reveal className="tb-card tb-card--flat" key={pillar.title} delay={index * 50} threshold={0}>
-                                <span className="tb-icon-bubble">
-                                    <i className={`fas ${pillar.icon}`} aria-hidden="true" />
-                                </span>
-                                <h3 style={{ fontSize: "1.03rem", fontFamily: "var(--main-font)", letterSpacing: 0 }}>{pillar.title}</h3>
-                                <p className="tb-small">{pillar.text}</p>
+                        {PILLARS.map((pillar, index) => (
+                            <Reveal className="tb-card tb-pillar" key={pillar.title} delay={index * 50} threshold={0}>
+                                <div className="tb-pillar-media">
+                                    <GatsbyImage image={pillarImages[index]} alt={pillar.alt} />
+                                </div>
+                                <div className="tb-pillar-body">
+                                    <h3>
+                                        {index + 1}. {pillar.title}
+                                    </h3>
+                                    <p className="tb-small">{pillar.text}</p>
+                                </div>
                             </Reveal>
                         ))}
                     </div>
+
+                    <Reveal className="tb-pillars-note">
+                        <p>
+                            A consciência sobre comportamentos de risco e dependências é um tema transversal, trabalhado conforme a necessidade de cada pessoa.
+                        </p>
+                        <p>
+                            <strong>Não existe saúde isolada em um único hábito.</strong> O que comemos, como dormimos, como nos movimentamos, nossas relações,
+                            nosso ambiente e a maneira como lidamos com as emoções estão conectados.
+                        </p>
+                        <p>
+                            Por isso, o tratamento nutricional não olha apenas para o prato. Ele considera a pessoa como um todo e trabalha, de maneira
+                            individualizada, os pilares que sustentam sua saúde e qualidade de vida.
+                        </p>
+                    </Reveal>
                 </div>
             </section>
 
@@ -164,15 +227,15 @@ export default function Metodo() {
             >
                 <a
                     className="tb-btn tb-btn--whatsapp"
-                    href={whatsappLink("Olá, Thaís! Quero aplicar o Método Seja Real, Não Perfeito.")}
+                    href={whatsappLink("Olá, Thaís! Quero agendar uma consulta avaliativa.")}
                     target="_blank"
                     rel="noreferrer"
                 >
                     <i className="fab fa-whatsapp" aria-hidden="true" />
-                    Falar no WhatsApp
+                    Agendar consulta avaliativa
                 </a>
-                <Link className="tb-btn tb-btn--ghost" to="/#atendimento">
-                    Ver formas de atendimento
+                <Link className="tb-btn tb-btn--ghost" to="/tratamento-nutricional">
+                    Conheça o tratamento nutricional
                 </Link>
             </CtaBanner>
         </Layout>
@@ -183,6 +246,6 @@ export const Head = () => (
     <Seo
         path="/metodo-seja-real-nao-perfeito"
         title="Método Seja Real, Não Perfeito | Thaís Basso"
-        description="Conheça o Método Seja Real, Não Perfeito: quatro fases que integram nutrição, comportamento e estilo de vida para hábitos sustentáveis e sem culpa."
+        description="A metodologia que orienta o tratamento nutricional: quatro fases — avaliar e compreender, nutrir e personalizar, ajustar e aprimorar, manter e conquistar autonomia — e os pilares da saúde."
     />
 );

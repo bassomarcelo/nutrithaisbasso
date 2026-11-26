@@ -15,6 +15,9 @@ export default function Footer() {
                                 <Link to="/">Início</Link>
                             </li>
                             <li>
+                                <Link to="/tratamento-nutricional">Tratamento nutricional</Link>
+                            </li>
+                            <li>
                                 <Link to="/metodo-seja-real-nao-perfeito">Método Seja Real, Não Perfeito</Link>
                             </li>
                             <li>
@@ -30,10 +33,13 @@ export default function Footer() {
                         <h3>Serviços</h3>
                         <ul>
                             <li>
-                                <Link to="/#atendimento">Atendimento presencial e online</Link>
+                                <Link to="/tratamento-nutricional">Consulta e acompanhamentos</Link>
                             </li>
                             <li>
-                                <Link to="/#planos">Planos e valores</Link>
+                                <Link to="/metodo-seja-real-nao-perfeito">Método Seja Real, Não Perfeito</Link>
+                            </li>
+                            <li>
+                                <Link to="/mentoria">Mentoria para nutricionistas</Link>
                             </li>
                         </ul>
                         <div className="tb-footer-social">

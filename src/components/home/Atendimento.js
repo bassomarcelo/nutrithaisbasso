@@ -8,14 +8,14 @@ export default function Atendimento() {
         <section className="tb-atendimento tb-section" id="atendimento">
             <div className="container-custom">
                 <Reveal className="tb-section-heading tb-section-heading--center">
-                    <span className="tb-eyebrow">Como funciona</span>
+                    <span className="tb-eyebrow">Presencial e online</span>
                     <h2>
-                        Presencial ou online,
+                        O cuidado acompanha você,
                         <br className="tb-br--sm" />
-                        do seu jeito
+                        onde estiver
                     </h2>
                     <p>
-                        Escolha o formato que mais se encaixa na sua rotina.
+                        Em ambos os formatos, a proposta é a mesma: um tratamento nutricional baseado em ciência, individualidade e mudanças sustentáveis.
                     </p>
                 </Reveal>
 

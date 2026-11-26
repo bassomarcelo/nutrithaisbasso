@@ -80,7 +80,7 @@ export default function Navbar(props) {
                                 onClick={() => setOpen(false)}
                             >
                                 <i className="fab fa-whatsapp" aria-hidden="true" />
-                                Agendar consulta
+                                Agendar consulta avaliativa
                             </a>
                             <div className="tb-navbar-menu-social">
                                 {SOCIAL_LINKS.map((social) => (
@@ -97,7 +97,7 @@ export default function Navbar(props) {
                             <i className="fab fa-instagram" aria-hidden="true" />
                         </a>
                         <a className="tb-btn tb-btn--primary tb-navbar-cta" href={whatsappLink()} target="_blank" rel="noreferrer">
-                            Agendar consulta
+                            Agendar consulta avaliativa
                         </a>
                     </div>
                 </div>

@@ -8,27 +8,15 @@ import Reveal from "../components/common/Reveal";
 import Seo from "../components/common/Seo";
 import { INSTAGRAM, whatsappLink } from "../content/site";
 
-const FORMATION = [
-    {
-        period: "2019–2021",
-        title: "Pós-graduação em Nutrição Funcional e Comportamento Alimentar",
-        institution: "UCS – Universidade de Caxias do Sul",
-    },
-    {
-        period: "2021",
-        title: "Especialização em Emagrecimento e Saúde",
-        institution: "NBE Academy",
-    },
-    {
-        period: "2012–2018",
-        title: "Graduação em Nutrição",
-        institution: "UCS – Universidade de Caxias do Sul",
-    },
-    {
-        period: "Contínuo",
-        title: "Mais de 10 cursos de especialização",
-        institution: "Saúde intestinal, nutrição vegetariana, saúde da mulher e fitoterapia",
-    },
+const TIMELINE = [
+    { period: "2026–atual", title: "Pós-graduação em Nutrição Clínica – Plenitude Educação", institution: "" },
+    { period: "2026", title: "Participação no Nutrição Brasil, Brasília", institution: "" },
+    { period: "2025", title: "Coautoria em trabalho científico apresentado em congresso nacional", institution: "" },
+    { period: "2023", title: "Início da atuação em pesquisa no grupo SMBE — Saúde da Mulher Baseada em Evidências", institution: "" },
+    { period: "2021–2022", title: "Especialização em Emagrecimento e Saúde", institution: "" },
+    { period: "2020", title: "Início da atuação empreendedora e clínica", institution: "" },
+    { period: "2019–2021", title: "Pós-graduação em Nutrição Funcional e Comportamento Alimentar", institution: "" },
+    { period: "2018", title: "Graduação em Nutrição – UCS", institution: "" },
 ];
 
 export default function Sobre() {
@@ -43,7 +31,7 @@ export default function Sobre() {
                 childImageSharp {
                     gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 88)
                 }
-            }    
+            }
             office: file(relativePath: { eq: "fotos-thais/foto-consultorio.png" }) {
                 childImageSharp {
                     gatsbyImageData(layout: FULL_WIDTH, placeholder: BLURRED, formats: [AUTO, WEBP], quality: 88)
@@ -60,7 +48,7 @@ export default function Sobre() {
             <PageHero
                 eyebrow="Conheça mais sobre mim"
                 title="Thaís Basso"
-                intro="Nutricionista clínica e comportamental. Uma trajetória construída entre a ciência da nutrição e a escuta do que faz sentido para a vida real das pessoas."
+                intro="Ciência, conhecimento e cuidado com pessoas. Nutricionista clínica e comportamental, empreendedora e apaixonada por ensinar."
                 image={<GatsbyImage image={portrait_banner} alt="Thaís Basso sorrindo, sentada junto à janela" />}
             >
                 <a
@@ -69,7 +57,7 @@ export default function Sobre() {
                     target="_blank"
                     rel="noreferrer"
                 >
-                    Quero conversar
+                    Agendar consulta avaliativa
                     <i className="fas fa-arrow-right" aria-hidden="true" />
                 </a>
                 <a className="tb-btn tb-btn--ghost" href={INSTAGRAM} target="_blank" rel="noreferrer">
@@ -83,22 +71,26 @@ export default function Sobre() {
                     <div className="tb-split">
                         <Reveal className="tb-split-copy">
                             <span className="tb-eyebrow">Minha história</span>
-                            <h2>Saúde é mais do que o corpo físico</h2>
+                            <h2>Ciência, conhecimento e cuidado com pessoas</h2>
                             <p className="tb-lead">
-                                Desde cedo eu sabia que queria trabalhar com saúde. Mas foi vivendo na pele um período de ansiedade intensa que entendi o tamanho
-                                real dessa responsabilidade.
+                                Sou Thaís Basso, nutricionista clínica e comportamental, empreendedora e apaixonada por ensinar.
                             </p>
                             <p>
-                                Uma rotina exaustiva, viagens de trabalho e noites sem dormir me mostraram que não importa onde estamos ou o que temos: se não
-                                estamos bem por dentro, tudo perde o sentido.
+                                Minha trajetória profissional começou na educação. Antes de me dedicar integralmente à nutrição, trabalhei por mais de dez anos
+                                como professora de inglês. Foi nessa experiência que desenvolvi uma das características que mais levo para minha atuação hoje: o
+                                prazer em ensinar, compartilhar conhecimento e ajudar pessoas a desenvolverem novas habilidades.
                             </p>
                             <p>
-                                Mudei o meu estilo de vida. Priorizei sono, movimento, pausas, terapia e uma alimentação que fizesse sentido para mim. Foi então que me
-                                apaixonei pela nutrição comportamental e pela medicina do estilo de vida.
+                                Em 2020, iniciei minha trajetória empreendedora na nutrição clínica, construindo meu próprio consultório e desenvolvendo uma
+                                abordagem que une ciência, comportamento alimentar e estilo de vida.
                             </p>
                             <p>
-                                Hoje, olho para cada pessoa em sua totalidade. Não trato apenas o que ela come, mas como vive, sente e se relaciona com a comida. É
-                                essa visão que guia o meu trabalho.
+                                Ao longo dessa jornada, já realizei mais de 5.000 atendimentos no Brasil e no exterior, acompanhando pessoas com diferentes
+                                objetivos e necessidades clínicas.
+                            </p>
+                            <p>
+                                Sou criadora do método Seja Real, Não Perfeito, desenvolvido a partir da prática clínica e da compreensão de que cuidar da saúde
+                                exige mais do que saber o que comer: exige aprender a transformar comportamentos e construir hábitos possíveis de manter.
                             </p>
 
                             <ul className="tb-stats">
@@ -133,20 +125,48 @@ export default function Sobre() {
             <section className="tb-section tb-section--lavender">
                 <div className="container-custom">
                     <Reveal className="tb-section-heading tb-section-heading--center">
-                        <span className="tb-eyebrow">Formação</span>
+                        <span className="tb-eyebrow">Formação e trajetória</span>
                         <h2>Ciência e atualização constante</h2>
-                        <p>Como uma profissional da saúde, baseio-me em estudos e análises com base científica para construir meu método e minha abordagem. Conheça um pouco mais sobre a minha formação profissional para cuidar, com responsabilidade, dos meus pacientes.</p>
+                        <p>Acredito que cuidar da saúde de outras pessoas exige estudo contínuo. Conheça a minha formação e a trajetória que sustenta o meu trabalho.</p>
                     </Reveal>
 
                     <div className="tb-formation">
-                        {FORMATION.map((item, index) => (
-                            <Reveal className="tb-formation-item" key={item.title} delay={index * 70}>
+                        {TIMELINE.map((item, index) => (
+                            <Reveal className="tb-formation-item" key={item.title} delay={index * 50}>
                                 <span className="tb-formation-period">{item.period}</span>
                                 <h3>{item.title}</h3>
                                 <p className="tb-formation-institution">{item.institution}</p>
                             </Reveal>
                         ))}
                     </div>
+
+                    <Reveal className="tb-science">
+                        <h3>Ciência e pesquisa</h3>
+                        <p>
+                            Desde 2023, participo como pesquisadora voluntária do grupo SMBE — Saúde da Mulher Baseada em Evidências, vinculado à Universidade de
+                            Caxias do Sul.
+                        </p>
+                        <p>
+                            Minha atuação envolve participação em reuniões científicas, colaboração na elaboração e aplicação de questionários validados, coleta
+                            de dados, traduções de materiais acadêmicos e contribuição para trabalhos e pôsteres científicos. Também participei como coautora de
+                            trabalho apresentado no XXI Congresso Brasileiro de Obesidade e Síndrome Metabólica, em 2025.
+                        </p>
+                        <h3>Atualização e desenvolvimento profissional</h3>
+                        <p>
+                            Participo de cursos, congressos, grupos de estudos e atividades de atualização científica, buscando aproximar as evidências mais
+                            atuais da realidade da prática clínica. Em 2026, participei do Nutrição Brasil, em Brasília, importante evento nacional de
+                            atualização científica e profissional em nutrição.
+                        </p>
+                        <h3>Minha essência</h3>
+                        <p>
+                            Eu acredito que saúde é construída diariamente, por meio das nossas escolhas, relações, comportamentos e da maneira como vivemos.
+                        </p>
+                        <p>
+                            Estudo, ensino e pratico aquilo em que acredito. Levo para o consultório a mesma curiosidade, dedicação e vontade de aprender que me
+                            acompanham desde o início da minha trajetória.
+                        </p>
+                        <p>Amo o que faço e acredito que o conhecimento só transforma quando conseguimos aplicá-lo à vida real.</p>
+                    </Reveal>
                 </div>
             </section>
 
@@ -161,8 +181,8 @@ export default function Sobre() {
                                 cabiam na vida real.
                             </p>
                             <p>
-                                A proposta é unir o que há de mais atual na nutrição com um olhar humano para comportamento, rotina e estilo de vida. Menos perfeição,
-                                mais consistência. Menos proibição, mais autonomia.
+                                A proposta é unir o que há de mais atual na nutrição com um olhar humano para comportamento, rotina e estilo de vida. Menos
+                                perfeição, mais consistência. Menos proibição, mais autonomia.
                             </p>
                             <p>
                                 É esse caminho que ofereço no consultório, com escuta, ciência e planos que respeitam a sua realidade.
@@ -199,8 +219,8 @@ export default function Sobre() {
                     <i className="fab fa-whatsapp" aria-hidden="true" />
                     Falar no WhatsApp
                 </a>
-                <Link className="tb-btn tb-btn--ghost" to="/#atendimento">
-                    Ver formas de atendimento
+                <Link className="tb-btn tb-btn--ghost" to="/tratamento-nutricional">
+                    Conheça o tratamento nutricional
                 </Link>
             </CtaBanner>
         </Layout>
@@ -211,6 +231,6 @@ export const Head = () => (
     <Seo
         path="/sobre"
         title="Sobre Thaís Basso | Nutricionista clínica e comportamental"
-        description="Conheça Thaís Basso, nutricionista clínica e comportamental (CRN-2 16231D), a criação do Método Seja Real, Não Perfeito e sua visão sobre saúde."
+        description="Conheça Thaís Basso, nutricionista clínica e comportamental, empreendedora e apaixonada por ensinar. Formação acadêmica, pesquisa científica e a criação do método Seja Real, Não Perfeito."
     />
 );
