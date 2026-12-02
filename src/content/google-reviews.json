@@ -1,13 +1,20 @@
 {
     "rating": 5,
-    "userRatingCount": 153,
-    "fetchedAt": "2026-11-04T23:42:45.519Z",
+    "userRatingCount": 156,
+    "fetchedAt": "2026-12-02T06:27:15.622Z",
     "reviews": [
         {
             "name": "Daiane Meurer",
             "text": "Estou adorando o acompanhamento com a Thais!  Ela é muito atenciosa, acolhedora e sempre busca adaptar o plano alimentar à minha rotina e aos meus objetivos, com bastante flexibilidade e opções variadas.\nGosto muito da forma como ela conduz as consultas, sempre ouvindo minhas preocupações e me ajudando a enxergar minha evolução de maneira mais leve, sem cobranças excessivas.\nRecomendo muito! 💕",
             "rating": 5,
-            "relativeTime": "3 semanas atrás",
+            "relativeTime": "um mês atrás",
+            "photo": null
+        },
+        {
+            "name": "Simoni Ramm",
+            "text": "Uma profissional maravilhosa, muito atenciosa, querida e acolhedora! Gosto muito dela, pois vai muito além da nutrição. Ela olha para a pessoa como um todo, se preocupa com o nosso bem-estar físico e emocional, sempre com muito carinho e compreensão. Faz toda a diferença ser atendida por alguém que nos escuta e entende. Recomendo de coração! ❤️",
+            "rating": 5,
+            "relativeTime": "um mês atrás",
             "photo": null
         },
         {
@@ -21,21 +28,14 @@
             "name": "Ruan Pablo",
             "text": "Fazer acompanhamento com a nutricionista foi uma das melhores decisões que tomei para cuidar da minha saúde. Desde a primeira consulta, ela não focou apenas em montar uma dieta, mas em entender meus objetivos, minhas dificuldades, minha rotina e até as crenças que, sem eu perceber, acabavam atrapalhando meu processo de emagrecimento.\n\nO atendimento é extremamente cuidadoso e individualizado. Todas as minhas dúvidas são esclarecidas com muita paciência, sempre com explicações claras e baseadas em conhecimento, o que me trouxe muito mais segurança para seguir o plano. Em vez de simplesmente entregar uma dieta, ela busca construir estratégias que realmente façam sentido para a minha realidade.\n\nEm apenas alguns meses de acompanhamento já consegui obter bons resultados, e o mais importante é que me sinto motivado e confiante para continuar.\n\nRecomendo para quem procura uma profissional competente, humana, atenciosa e realmente comprometida com a evolução dos seus pacientes.",
             "rating": 5,
-            "relativeTime": "4 meses atrás",
+            "relativeTime": "5 meses atrás",
             "photo": null
         },
         {
             "name": "Grazielli Padilha Vieira",
             "text": "Eu faço acompanhamento online com a Thais ha mais de 6 meses. Tem sido uma experiencia otima e me ajudou a melhorar minha saude intestinal, minha rotina e ter mais consciência sobre a forma como me alimento. O que gosto aqui é que ela foca em nutrir, desinflamar e mudar hábitos sem receitas prontas ou formulas magicas.\nSou alérgica ao glúten e tomar ciencia de gatilhos comportamentais, aprender a escolher melhor os alimentos e encontrar um caminho q funciona pra mim. Thais é uma profissional humanizada, gentil e super aberta a ouvir o paciente. Adoro nossos encontros e esse tem sido um processo leve e dinâmico de  mudanças de habitos e comportamentos. Obriigada Nutri Thais!",
             "rating": 5,
-            "relativeTime": "6 meses atrás",
-            "photo": null
-        },
-        {
-            "name": "Mariele Baldasso",
-            "text": "Participei do desafio de 21 dias e, mesmo já tendo uma rotina bem estruturada de hábitos saudáveis há anos, achei a proposta muito valiosa.\n\nFoi uma experiência importante para reforçar práticas que muitas vezes a gente faz no automático, mas que precisam de constância e intenção. Além disso, o acompanhamento e a forma como tudo foi conduzido fazem toda diferença, pois trazem mais consciência e organização no dia a dia.\n\nAcredito que para quem está começando, o desafio tem um potencial ainda maior, porque direciona de forma simples e aplicável. E mesmo para quem já vive esse estilo de vida, sempre existem pontos para ajustar, revisar e fortalecer. 🤍",
-            "rating": 5,
-            "relativeTime": "6 meses atrás",
+            "relativeTime": "7 meses atrás",
             "photo": null
         }
     ]
