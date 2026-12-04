@@ -10,11 +10,9 @@ export default function PageHero({ eyebrow, title, intro, image, imageAlt = "", 
 
             <div className="container-custom">
                 <div className={`tb-page-hero-grid ${image ? "" : "tb-page-hero-grid--solo"}`.trim()}>
-                    <Reveal className="tb-page-hero-copy">
+                    <Reveal className="tb-page-hero-head">
                         {eyebrow && <span className="tb-eyebrow">{eyebrow}</span>}
                         <h1>{title}</h1>
-                        {intro && <p className="tb-lead">{intro}</p>}
-                        {children && <div className="tb-actions">{children}</div>}
                     </Reveal>
 
                     {image && (
@@ -24,6 +22,11 @@ export default function PageHero({ eyebrow, title, intro, image, imageAlt = "", 
                             </div>
                         </Reveal>
                     )}
+
+                    <Reveal className="tb-page-hero-copy" delay={100}>
+                        {intro && <p className="tb-lead">{intro}</p>}
+                        {children && <div className="tb-actions">{children}</div>}
+                    </Reveal>
                 </div>
 
                 {after && <div className="tb-page-hero-after">{after}</div>}

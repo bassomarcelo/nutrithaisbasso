@@ -22,6 +22,11 @@ export default function AboutPreview() {
         <section className="tb-about-preview tb-section tb-section--lavender" id="sobre">
             <div className="container-custom">
                 <div className="tb-about-preview-grid">
+                    <Reveal className="tb-about-preview-head">
+                        <span className="tb-eyebrow">Quem sou eu?</span>
+                        <h2>Nutrição com escuta, ciência e realidade</h2>
+                    </Reveal>
+
                     <Reveal className="tb-about-preview-media">
                         <span className="tb-about-preview-shape" aria-hidden="true" />
                         <div className="tb-about-preview-photo">
@@ -33,10 +38,7 @@ export default function AboutPreview() {
                         </div> */}
                     </Reveal>
 
-                    <Reveal className="tb-about-preview-copy" delay={120}>
-                        <span className="tb-eyebrow">Quem sou eu?</span>
-                        <h2>Nutrição com escuta, ciência e realidade</h2>
-                        
+                    <Reveal className="tb-about-preview-body" delay={120}>
                         <p className="tb-lead">
                             Sou Thaís Basso, nutricionista, pós-graduada em Nutrição Funcional e Comportamento Alimentar, especialista em Emagrecimento e Saúde e
                             pós-graduanda em Nutrição Clínica. Criadora do método Seja Real, Não Perfeito, que integra ciência da nutrição, comportamento alimentar,

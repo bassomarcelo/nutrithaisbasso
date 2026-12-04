@@ -111,23 +111,37 @@
 .tb-split {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(32px, 6vw, 80px);
+    grid-template-areas:
+        "head media"
+        "rest media";
+    column-gap: clamp(32px, 6vw, 80px);
+    row-gap: 10px;
     align-items: center;
 }
 
-.tb-split--reverse .tb-split-copy {
-    order: 2;
+/* No split reverso a imagem fica à esquerda */
+.tb-split--reverse {
+    grid-template-areas:
+        "media head"
+        "media rest";
 }
 
-.tb-split--reverse .tb-split-media {
-    order: 1;
+
+
+.tb-split-rest {
+    grid-area: rest;
 }
 
-.tb-split-copy h2 {
-    margin-bottom: 0.35em;
+.tb-split-media {
+    grid-area: media;
+    align-self: center;
 }
 
-.tb-split-copy .tb-lead {
+.tb-split-head h2 {
+    margin-bottom: 0;
+}
+
+.tb-split-rest .tb-lead {
     margin-bottom: 22px;
 }
 
@@ -277,6 +291,7 @@
 
 .tb-step-number {
     display: grid;
+    grid-row: 1 / span 2;
     place-items: center;
     width: 72px;
     height: 72px;
@@ -299,8 +314,19 @@
 }
 
 .tb-step-icon {
+    display: block;
     margin-bottom: 10px;
     color: var(--pallete-fisrt);
+}
+
+.tb-step-header {
+    grid-column: 2;
+    align-self: start;
+}
+
+.tb-step-body {
+    grid-column: 2;
+    align-self: center;
 }
 
 /* Formação (Sobre) */
@@ -545,12 +571,11 @@
 
     .tb-split {
         grid-template-columns: minmax(0, 1fr);
-        gap: 34px;
-    }
-
-    .tb-split--reverse .tb-split-copy,
-    .tb-split--reverse .tb-split-media {
-        order: initial;
+        grid-template-areas:
+            "head"
+            "media"
+            "rest";
+        gap: 14px;
     }
 
     .tb-split-media {
@@ -618,6 +643,10 @@
     .tb-swipe-sm > * {
         flex: 0 0 min(78vw, 320px);
         scroll-snap-align: center;
+    }
+
+    .tb-tag {
+        text-align: center;
     }
 }
 
@@ -815,4 +844,86 @@
 
 .tb-text-list > .tb-check-list {
     margin-bottom: 1.1rem;
+}
+
+/* =========================================================
+   Touch: sem efeitos de hover que "afundam/erguem" os cards
+   (em telas de toque o hover dispara ao tocar e sacode o card)
+   ========================================================= */
+@media (hover: none), (pointer: coarse) {
+    .tb-card:hover,
+    .tb-plan-card:hover,
+    .tb-plan-card--featured:hover,
+    .tb-plan-icon:hover,
+    .tb-atendimento-card:hover,
+    .tb-testimonial-card:hover,
+    .tb-not-found-card:hover,
+    .tb-method-card:hover,
+    .tb-step:hover,
+    .tb-btn:hover,
+    button.btn:hover,
+    .tb-testimonials-arrow:hover,
+    .tb-whatsapp-float:hover {
+        transform: none !important;
+    }
+}
+
+/* =========================================================
+   Mobile: cards sem qualquer movimento vertical
+   — hover neutralizado acima e animação de entrada (Reveal)
+     totalmente desativada nesses cartões.
+   ========================================================= */
+@media (max-width: 767px) {
+    .tb-plan-card.reveal,
+    .tb-card.reveal,
+    .tb-step.reveal,
+    .tb-method-card.reveal,
+    .tb-atendimento-card.reveal,
+    .tb-testimonial-card.reveal,
+    .tb-not-found-card.reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
+/* =========================================================
+   Quatro fases no mobile: cabeçalho número + título (sem emoji)
+   e descrição ocupando 100% da largura do card.
+   ========================================================= */
+@media (max-width: 767px) {
+    .tb-steps.tb-swipe-sm .tb-step-icon {
+        display: none;
+    }
+
+    .tb-steps.tb-swipe-sm .tb-step {
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 14px;
+        padding: 20px 22px 22px;
+    }
+
+    .tb-steps.tb-swipe-sm .tb-step-number {
+        grid-column: 1;
+        grid-row: 1;
+        align-self: center;
+        width: 58px;
+        height: 58px;
+        border-radius: 20px;
+        font-size: 2rem;
+    }
+
+    .tb-steps.tb-swipe-sm .tb-step-header {
+        grid-column: 2;
+        grid-row: 1;
+        align-self: center;
+    }
+
+    .tb-steps.tb-swipe-sm .tb-step h3 {
+        margin-bottom: 0;
+    }
+
+    .tb-steps.tb-swipe-sm .tb-step-body {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
 }

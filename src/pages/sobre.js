@@ -69,9 +69,12 @@ export default function Sobre() {
             <section className="tb-section">
                 <div className="container-custom">
                     <div className="tb-split">
-                        <Reveal className="tb-split-copy">
+                        <Reveal className="tb-split-head">
                             <span className="tb-eyebrow">Minha história</span>
                             <h2>Ciência, conhecimento e cuidado com pessoas</h2>
+                        </Reveal>
+
+                        <Reveal className="tb-split-rest" delay={120}>
                             <p className="tb-lead">
                                 Sou Thaís Basso, nutricionista clínica e comportamental, empreendedora e apaixonada por ensinar.
                             </p>
@@ -173,9 +176,12 @@ export default function Sobre() {
             <section className="tb-section">
                 <div className="container-custom">
                     <div className="tb-split tb-split--reverse">
-                        <Reveal className="tb-split-copy">
+                        <Reveal className="tb-split-head">
                             <span className="tb-eyebrow">O método</span>
                             <h2>Como nasceu o Seja Real, Não Perfeito</h2>
+                        </Reveal>
+
+                        <Reveal className="tb-split-rest" delay={120}>
                             <p className="tb-lead">
                                 O método nasceu da prática clínica, ao perceber que as pessoas não falhavam por falta de informação. Falhavam porque os planos não
                                 cabiam na vida real.

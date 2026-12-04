@@ -35,9 +35,12 @@ export default function Home() {
             <section className="tb-section" id="caminho">
                 <div className="container-custom">
                     <div className="tb-split">
-                        <Reveal className="tb-split-copy">
+                        <Reveal className="tb-split-head">
                             <span className="tb-eyebrow">Como posso ajudar?</span>
                             <h2>Cada pessoa tem uma história. Cada tratamento precisa ter um caminho.</h2>
+                        </Reveal>
+
+                        <Reveal className="tb-split-rest" delay={120}>
                             <p>
                                 Você pode estar buscando emagrecimento, melhora da saúde intestinal, organização alimentar, mais energia, melhora da composição
                                 corporal ou uma relação mais equilibrada com a comida.

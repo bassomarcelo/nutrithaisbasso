@@ -36,12 +36,46 @@ export default function Hero() {
 
             <div className="container-custom">
                 <div className="tb-hero-grid">
-                    <Reveal className="tb-hero-copy">
+                    <Reveal className="tb-hero-head">
                         <h1 className="tb-hero-title">
                             <span className="tb-hero-title-top">Thaís Basso · Nutricionista Clínica e Comportamental</span>
                             Nutrição para <em>hábitos reais</em>
                         </h1>
                         <p className="tb-hero-subtitle">Sua saúde não precisa de perfeição, precisa de um plano.</p>
+                    </Reveal>
+
+                                        <Reveal className="tb-hero-visual" delay={120}>
+                        <div className="tb-hero-ring" aria-hidden="true" />
+                        <div className="tb-hero-photo">
+                            <GatsbyImage image={image} alt="Thaís Basso em uma cozinha, sorrindo, com vegetais frescos sobre a bancada" />
+                        </div>
+
+                        <div className="tb-hero-card tb-hero-card--method">
+                            <span className="tb-hero-card-icon">
+                                <i className="fas fa-seedling" aria-hidden="true" />
+                            </span>
+                            <span>
+                                <strong>Método próprio</strong>
+                                Seja Real, Não Perfeito
+                            </span>
+                        </div>
+
+                        <div className="tb-hero-card tb-hero-card--numbers">
+                            <strong>+5.000</strong>
+                            <span>
+                                atendimentos
+                                <br />
+                                transformadores
+                            </span>
+                        </div>
+
+                        <div className="tb-hero-card tb-hero-card--online">
+                            <i className="fas fa-video" aria-hidden="true" />
+                            Atendimento presencial e online
+                        </div>
+                    </Reveal>
+
+<Reveal className="tb-hero-body" delay={100}>
                         <p className="tb-hero-text">
                             Nutrição clínica, comportamento alimentar e estilo de vida integrados em um tratamento individualizado, que respeita sua história,
                             suas necessidades e seu momento de vida. Mais do que entregar uma dieta, meu trabalho é ajudar você a compreender seu corpo, transformar
@@ -79,36 +113,6 @@ export default function Hero() {
                         </ul>
                     </Reveal>
 
-                    <Reveal className="tb-hero-visual" delay={120}>
-                        <div className="tb-hero-ring" aria-hidden="true" />
-                        <div className="tb-hero-photo">
-                            <GatsbyImage image={image} alt="Thaís Basso em uma cozinha, sorrindo, com vegetais frescos sobre a bancada" />
-                        </div>
-
-                        <div className="tb-hero-card tb-hero-card--method">
-                            <span className="tb-hero-card-icon">
-                                <i className="fas fa-seedling" aria-hidden="true" />
-                            </span>
-                            <span>
-                                <strong>Método próprio</strong>
-                                Seja Real, Não Perfeito
-                            </span>
-                        </div>
-
-                        <div className="tb-hero-card tb-hero-card--numbers">
-                            <strong>+5.000</strong>
-                            <span>
-                                atendimentos
-                                <br />
-                                transformadores
-                            </span>
-                        </div>
-
-                        <div className="tb-hero-card tb-hero-card--online">
-                            <i className="fas fa-video" aria-hidden="true" />
-                            Atendimento presencial e online
-                        </div>
-                    </Reveal>
                 </div>
             </div>
 

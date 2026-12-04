@@ -19,7 +19,7 @@ export default function Precision() {
                     </p>
                 </Reveal>
 
-                <div className="tb-split">
+                <div className="tb-split tb-split--flat">
                     <Reveal className="tb-split-copy tb-text-list">
                         <p>Disponibilizo, conforme indicação e interesse:</p>
                         <ul className="tb-check-list">

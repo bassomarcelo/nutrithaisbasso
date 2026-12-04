@@ -138,13 +138,15 @@ export default function Metodo() {
                         <p>Um processo educativo e comportamental, que respeita o momento de cada pessoa, suas dificuldades, suas possibilidades e sua prontidão para mudar.</p>
                     </Reveal>
 
-                    <div className="tb-steps">
+                    <div className="tb-steps tb-swipe-sm">
                         {METHOD_PHASES.map((phase, index) => (
                             <Reveal className="tb-step" key={phase.number} delay={index * 80}>
                                 <span className="tb-step-number">{phase.number}</span>
-                                <div>
+                                <div className="tb-step-header">
                                     <i className={`fas ${phase.icon} tb-step-icon`} aria-hidden="true" />
                                     <h3>{phase.title}</h3>
+                                </div>
+                                <div className="tb-step-body">
                                     <p>{phase.text}</p>
                                 </div>
                             </Reveal>
